@@ -1,8 +1,8 @@
 class Collabmd < Formula
   desc "Collaborative markdown vault server"
   homepage "https://github.com/andes90/collabmd"
-  url "https://github.com/andes90/collabmd/archive/refs/tags/v0.1.58.tar.gz"
-  sha256 "64dec8611aea97fc554b4cf333a72d46c38e9d0c3e210adbc77548558f9f196d"
+  url "https://github.com/andes90/collabmd/archive/refs/tags/v0.1.59.tar.gz"
+  sha256 "072e6e6bbf768ebe476f302b28d076150ca45f4b2defff517d8935c9c8a33249"
   license "MIT"
 
   depends_on "node"
